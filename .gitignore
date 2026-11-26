@@ -1,0 +1,28 @@
+#
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# SSH host keys
+server.key
+server.key.pub
+*.pem
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
+
+# IDE settings
+.vscode/

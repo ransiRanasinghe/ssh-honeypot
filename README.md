@@ -45,13 +45,6 @@ ssh-honeypot/
 
 ## Installation
 
-Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd ssh-honeypot
-```
-
 Create a virtual environment:
 
 ```bash
